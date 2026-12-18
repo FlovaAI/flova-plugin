@@ -13,7 +13,7 @@
           "Write"
         ],
         "category": "Creativity",
-        "composerIcon": "./assets/logo-dark.png",
+        "composerIcon": "./assets/composer-24.png",
         "defaultPrompt": [
           "Create a Flova video project from my requirements and materials.",
           "Show the live progress and new previews for my Flova video.",
