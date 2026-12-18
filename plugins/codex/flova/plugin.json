@@ -13,7 +13,7 @@
           "Write"
         ],
         "category": "Creativity",
-        "composerIcon": "./assets/logo.png",
+        "composerIcon": "./assets/composer-24.png",
         "defaultPrompt": [
           "Create a Flova video project from my requirements and materials.",
           "Show the live progress and new previews for my Flova video.",
@@ -22,6 +22,7 @@
         "developerName": "Flova",
         "displayName": "Flova",
         "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo-dark.png",
         "longDescription": "Use Flova projects, materials, video generation, realtime previews, exports, and downloads from Codex.",
         "privacyPolicyURL": "https://www.flova.ai/en/privacy-policy/",
         "shortDescription": "Your Personal AI Video Agent",
